@@ -1,0 +1,31 @@
+{
+  "data": {
+    "characters": {
+      "info": {
+        "count": 826,
+        "pages": 42,
+        "next": 5,
+        "prev": 3
+      },
+      "results": [
+        {
+          "id": "61",
+          "name": "Coach Feratu",
+          "status": "Dead",
+          "species": "Mythological Creature",
+          "type": "Vampire",
+          "gender": "Male"
+        },
+        {
+          "id": "62",
+          "name": "Cousin Nicky",
+          "status": "Dead",
+          "species": "Alien",
+          "type": "",
+          "gender": "Male"
+        }
+        // ... more characters for page 4
+      ]
+    }
+  }
+}
